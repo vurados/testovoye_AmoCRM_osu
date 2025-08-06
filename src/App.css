@@ -1,0 +1,128 @@
+#root {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.circle {
+	position: absolute;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 50%;
+	background-color: rgb(211, 35, 35);
+	transition: transform 0.2s ease-in-out;
+}
+
+.container {
+	display: flex;
+	flex: auto;
+	width: 100%;
+	height: 100%;
+	flex-direction: row;
+	align-items: center;
+}
+
+.playfield_container {
+	display: flex;
+	position: relative;
+	flex: 8;
+	height: 100%;
+	background-color: rgb(187, 186, 204);
+	border: 2px solid #8e8ea5;
+	border-radius: 5px;
+	overflow: hidden;
+}
+
+.playfield {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+}
+
+.start_button {
+	display: block;
+	z-index: 10;
+	padding: 0.6rem 2rem;
+	margin: 0 auto;
+	font-size: 1.5rem;
+	max-height: 10%;
+	max-width: 15%;
+	min-height: min-content;
+	min-width: min-content;
+	align-self: center;
+	text-align: center;
+	background-color: #3a694c;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.scoreBoard_container {
+	display: flex;
+	margin: 0.5rem;
+	flex-direction: column;
+	position: relative;
+	text-align: center;
+	flex: 1;
+	height: 30%;
+	min-width: min-content;
+	min-height: min-content;
+	border: 2px solid #8e8ea5;
+	background-color: rgb(47, 48, 53);
+	border-radius: 5px;
+	overflow: hidden;
+}
+
+.scoreBoard_container h2 {
+	margin: 0.5rem 1rem;
+	font-size: 2rem;
+}
+
+.score {
+	position: relative;
+	margin: 0.5rem auto 0;
+
+	font-size: 1rem;
+}
+
+.score_index {
+	display: inline-block;
+	width: 2rem;
+	text-align: left;
+}
+
+.modal {
+	position: relative;
+	z-index: 1000;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.modal h2 {
+	font-size: 2rem;
+	margin: 0.5rem 0;
+	color: white;
+}
+
+.modal p {
+	font-size: 1.5rem;
+	margin: 0.5rem 0;
+	color: white;
+}
+
+.modal button {
+	margin-top: 2rem;
+	padding: 0.6rem 1.2rem;
+	font-size: 1.2rem;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
